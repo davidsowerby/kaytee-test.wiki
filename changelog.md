@@ -2,6 +2,75 @@
 # Change Log for simplycd-test
 
 
+# [0.0.3.1.1c1f4a4](https://github.com/davidsowerby/simplycd-test/tree/0.0.3.1.1c1f4a4) (2017-05-18)
+
+## Summary
+
+- Merge branch 'simplycd' into develop
+- 1- all test phases included - tidied build.gradle
+
+
+## Issues closed
+   None
+
+## Detail
+
+Merge branch 'simplycd' into develop
+
+# Conflicts:
+#	build.gradle
+
+
+---
+
+1- all test phases included - tidied build.gradle
+
+
+---
+---
+
+# [0.0.3.1.fd7b879](https://github.com/davidsowerby/simplycd-test/tree/0.0.3.1.fd7b879) (2017-05-18)
+
+## Summary
+
+- 1- all test phases included
+- 1 - Pass integration test quality gate
+- 1 - Pass integration test, fail integration test quality gate
+- 1 - Pass integration test, no integration test quality gate
+- 1 - Fail integration test
+
+
+## Issues closed
+   None
+
+## Detail
+
+1- all test phases included
+
+
+---
+
+1 - Pass integration test quality gate
+
+
+---
+
+1 - Pass integration test, fail integration test quality gate
+
+
+---
+
+1 - Pass integration test, no integration test quality gate
+
+
+---
+
+1 - Fail integration test
+
+
+---
+---
+
 # [0.0.3.0.38c4240](https://github.com/davidsowerby/simplycd-test/tree/0.0.3.0.38c4240) (2017-05-08)
 
 ## Summary
