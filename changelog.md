@@ -1,8 +1,188 @@
 
-# Change Log for simplycd-test
+# Change Log for kaytee-test
 
 
-# [0.0.3.1.c978f8d](https://github.com/davidsowerby/simplycd-test/tree/0.0.3.1.c978f8d) (2017-05-20)
+# [0.0.4.10.1779fa9](https://github.com/davidsowerby/kaytee-test/tree/0.0.4.10.1779fa9) (2017-05-31)
+
+## Summary
+
+- kaytee plugin to 0.9.18.62
+- Renamed 'kaytee'
+- Updated to lifecycle 0.9.15.59
+- bintray in plugin, some new defaults defined
+- bintray in plugin
+- bintray publications in plugin, plugin tidied
+- bintray publications in plugin
+- artifacts block in plugin
+- publishing block in plugin
+- SourcesJar and Javadoc jar coming from plugin
+- Publishing from plugin
+- simplycd config before publishing and bintray
+- Corrected version
+
+
+## Issues closed
+   None
+
+## Detail
+
+kaytee plugin to 0.9.18.62
+
+
+---
+
+Renamed 'kaytee'
+
+
+---
+
+Updated to lifecycle 0.9.15.59
+
+
+---
+
+bintray in plugin, some new defaults defined
+
+
+---
+
+bintray in plugin
+
+
+---
+
+bintray publications in plugin, plugin tidied
+
+
+---
+
+bintray publications in plugin
+
+
+---
+
+artifacts block in plugin
+
+
+---
+
+publishing block in plugin
+
+
+---
+
+SourcesJar and Javadoc jar coming from plugin
+
+
+---
+
+Publishing from plugin
+
+
+---
+
+simplycd config before publishing and bintray
+
+
+---
+
+Corrected version
+
+
+---
+---
+
+# [0.0.3.4.588afa6](https://github.com/davidsowerby/kaytee-test/tree/0.0.3.4.588afa6) (2017-05-25)
+
+## Summary
+
+- Corrected version
+- updated lifecycle to 0.9.12.54
+
+
+## Issues closed
+   None
+
+## Detail
+
+Corrected version
+
+
+---
+
+updated lifecycle to 0.9.12.54
+
+
+---
+---
+
+# [unspecified](https://github.com/davidsowerby/kaytee-test/tree/unspecified) (2017-05-24)
+
+## Summary
+
+- updated lifecycle to 0.9.10.52
+
+
+## Issues closed
+   None
+
+## Detail
+
+updated lifecycle to 0.9.10.52
+
+
+---
+---
+
+# [0.0.3.2.108f6fa](https://github.com/davidsowerby/kaytee-test/tree/0.0.3.2.108f6fa) (2017-05-24)
+
+## Summary
+
+- updated lifecycle to 0.9.4.46
+
+
+## Issues closed
+   None
+
+## Detail
+
+updated lifecycle to 0.9.4.46
+
+
+---
+---
+
+# [0.0.3.2.a63bcfe](https://github.com/davidsowerby/kaytee-test/tree/0.0.3.2.a63bcfe) (2017-05-24)
+
+## Summary
+
+- Merge branch 'develop'
+- updated lifecycle to 0.9.0.42
+- updated lifecycle to 0.8.0.41
+
+
+## Issues closed
+   None
+
+## Detail
+
+Merge branch 'develop'
+
+
+---
+
+updated lifecycle to 0.9.0.42
+
+
+---
+
+updated lifecycle to 0.8.0.41
+
+
+---
+---
+
+# [0.0.3.1.c978f8d](https://github.com/davidsowerby/kaytee-test/tree/0.0.3.1.c978f8d) (2017-05-20)
 
 ## Summary
 
