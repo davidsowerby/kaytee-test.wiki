@@ -2,6 +2,30 @@
 # Change Log for kaytee-test
 
 
+# [0.0.4.11.75a46e6](https://github.com/davidsowerby/kaytee-test/tree/0.0.4.11.75a46e6) (2017-05-31)
+
+## Summary
+
+- release to bintray and merge to master disabled
+- kaytee plugin to 0.9.19.63
+
+
+## Issues closed
+   None
+
+## Detail
+
+release to bintray and merge to master disabled
+
+
+---
+
+kaytee plugin to 0.9.19.63
+
+
+---
+---
+
 # [0.0.4.10.1779fa9](https://github.com/davidsowerby/kaytee-test/tree/0.0.4.10.1779fa9) (2017-05-31)
 
 ## Summary
