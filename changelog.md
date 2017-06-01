@@ -2,6 +2,24 @@
 # Change Log for kaytee-test
 
 
+# [0.0.4.14.21c124e](https://github.com/davidsowerby/kaytee-test/tree/0.0.4.14.21c124e) (2017-06-01)
+
+## Summary
+
+- KayTee plugin to 0.9.22.66
+
+
+## Issues closed
+   None
+
+## Detail
+
+KayTee plugin to 0.9.22.66
+
+
+---
+---
+
 # [0.0.4.13.b36844b](https://github.com/davidsowerby/kaytee-test/tree/0.0.4.13.b36844b) (2017-06-01)
 
 ## Summary
