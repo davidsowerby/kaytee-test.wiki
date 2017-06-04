@@ -43,8 +43,6 @@ KayTee plugin to 0.9.21.65
 ## Summary
 
 - KayTee plugin to 0.9.20.64
-- release to bintray and merge to master disabled
-- kaytee plugin to 0.9.19.63
 
 
 ## Issues closed
@@ -56,6 +54,20 @@ KayTee plugin to 0.9.20.64
 
 
 ---
+---
+
+# [0.0.4.11.75a46e6](https://github.com/davidsowerby/kaytee-test/tree/0.0.4.11.75a46e6) (2017-06-04)
+
+## Summary
+
+- release to bintray and merge to master disabled
+- kaytee plugin to 0.9.19.63
+
+
+## Issues closed
+   None
+
+## Detail
 
 release to bintray and merge to master disabled
 
