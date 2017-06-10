@@ -2,6 +2,24 @@
 # Change Log for kaytee-test
 
 
+# [0.0.4.15.e85023c](https://github.com/davidsowerby/kaytee-test/tree/0.0.4.15.e85023c) (2017-06-10)
+
+## Summary
+
+- Failing unit test
+
+
+## Issues closed
+   None
+
+## Detail
+
+Failing unit test
+
+
+---
+---
+
 # [0.0.4.15.e9eca1c](https://github.com/davidsowerby/kaytee-test/tree/0.0.4.15.e9eca1c) (2017-06-09)
 
 ## Summary
