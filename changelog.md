@@ -2,6 +2,126 @@
 # Change Log for kaytee-test
 
 
+# [0.0.4.15.e9eca1c](https://github.com/davidsowerby/kaytee-test/tree/0.0.4.15.e9eca1c) (2017-06-09)
+
+## Summary
+
+- updated commit id for delegate again
+
+
+## Issues closed
+   None
+
+## Detail
+
+updated commit id for delegate again
+
+
+---
+---
+
+# [0.0.4.15.e43c8f9](https://github.com/davidsowerby/kaytee-test/tree/0.0.4.15.e43c8f9) (2017-06-09)
+
+## Summary
+
+- updated commit id for delegate
+
+
+## Issues closed
+   None
+
+## Detail
+
+updated commit id for delegate
+
+
+---
+---
+
+# [0.0.4.15.7913d9d](https://github.com/davidsowerby/kaytee-test/tree/0.0.4.15.7913d9d) (2017-06-09)
+
+## Summary
+
+- specified commit id for delegate
+- delegated functional test to kaytee-test-delegate
+
+
+## Issues closed
+   None
+
+## Detail
+
+specified commit id for delegate
+
+
+---
+
+delegated functional test to kaytee-test-delegate
+
+
+---
+---
+
+# [0.0.4.15.2e2e315](https://github.com/davidsowerby/kaytee-test/tree/0.0.4.15.2e2e315) (2017-06-09)
+
+## Summary
+
+- updated plugin to 0.11.2.0
+
+
+## Issues closed
+   None
+
+## Detail
+
+updated plugin to 0.11.2.0
+
+
+---
+---
+
+# [0.0.4.15.06bb5b7](https://github.com/davidsowerby/kaytee-test/tree/0.0.4.15.06bb5b7) (2017-06-09)
+
+## Summary
+
+- updated plugin to 0.11.1.0
+
+
+## Issues closed
+   None
+
+## Detail
+
+updated plugin to 0.11.1.0
+
+
+---
+---
+
+# [0.0.4.15.e9a4c25](https://github.com/davidsowerby/kaytee-test/tree/0.0.4.15.e9a4c25) (2017-06-07)
+
+## Summary
+
+- Updated kaytee-plugin to 0.9.25.69
+- prod module deleted
+
+
+## Issues closed
+   None
+
+## Detail
+
+Updated kaytee-plugin to 0.9.25.69
+
+
+---
+
+prod module deleted
+
+
+---
+---
+
 # [0.0.4.14.21c124e](https://github.com/davidsowerby/kaytee-test/tree/0.0.4.14.21c124e) (2017-06-01)
 
 ## Summary
