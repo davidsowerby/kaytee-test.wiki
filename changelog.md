@@ -2,6 +2,166 @@
 # Change Log for kaytee-test
 
 
+# [0.6.3.0.7ac2e38](https://github.com/davidsowerby/kaytee-test/tree/0.6.3.0.7ac2e38) (2017-07-25)
+
+## Summary
+
+- 3 Scenario - All tests pass.  plugin 15.3.0, delegate kaytee enabled, no merge to master or bintray
+- Scenario - All tests pass.  plugin 15.3.0, delegate kaytee enabled, no merge to master or bintray
+- Scenario - All tests pass.  plugin 15.3.0, delegate kaytee enabled, no merge to master or bintray
+- Scenario - Unit test fails.  plugin 15.3.0, delegate kaytee enabled, no merge to master or bintray
+- Scenario - Unit test fails.  plugin 15.3.0, delegate kaytee enabled
+- Scenario - All tests pass.  plugin 15.3.0, delegate kaytee enabled
+- Scenario - All tests pass.  plugin 15.3.0, delegate kaytee enabled
+- Scenario - All tests pass.  Updated to plugin 15.3.0
+- Scenario - Unit test fails.  Updated to plugin 15.3.0
+- Updated to plugin 15.0.0
+- Scenario - unit test fails - plugin 0.12.10.0, all enabled except production test
+- Scenario - all pass - plugin 0.12.10.0, all enabled except production test
+- Scenario - all pass - plugin 0.12.8.0, all enabled except production test
+- Scenario - unit test fails - plugin 0.12.8.0, all enabled except production test
+- Scenario - unit test fails - plugin 0.12.7.0, all enabled except production test
+- Scenario - all pass - plugin 0.12.7.0, all enabled except production test
+- Scenario - all pass - plugin 0.12.5.0, mergeToMaster, versionTag and bintray all enabled
+- Scenario - unit test fail - plugin 0.12.5.0, mergeToMaster, versionTag and bintray all enabled
+- Scenario - unit test fail - updated plugin to 0.12.5.0
+- Scenario - success - updated plugin to 0.12.5.0, corrected version
+- Scenario - success - updated plugin to 0.12.5.0
+- Scenario - unit test fail - updated plugin to 0.12.1.0
+- Scenario - success - updated plugin to 0.12.1.0
+- Scenario - success - updated plugin to 0.12.0
+
+
+## Issues closed
+   None
+
+## Detail
+
+3 Scenario - All tests pass.  plugin 15.3.0, delegate kaytee enabled, no merge to master or bintray
+
+
+---
+
+Scenario - All tests pass.  plugin 15.3.0, delegate kaytee enabled, no merge to master or bintray
+
+
+---
+
+Scenario - All tests pass.  plugin 15.3.0, delegate kaytee enabled, no merge to master or bintray
+
+
+---
+
+Scenario - Unit test fails.  plugin 15.3.0, delegate kaytee enabled, no merge to master or bintray
+
+
+---
+
+Scenario - Unit test fails.  plugin 15.3.0, delegate kaytee enabled
+
+
+---
+
+Scenario - All tests pass.  plugin 15.3.0, delegate kaytee enabled
+
+
+---
+
+Scenario - All tests pass.  plugin 15.3.0, delegate kaytee enabled
+
+
+---
+
+Scenario - All tests pass.  Updated to plugin 15.3.0
+
+
+---
+
+Scenario - Unit test fails.  Updated to plugin 15.3.0
+
+
+---
+
+Updated to plugin 15.0.0
+
+
+---
+
+Scenario - unit test fails - plugin 0.12.10.0, all enabled except production test
+
+test delegate also updated
+
+
+---
+
+Scenario - all pass - plugin 0.12.10.0, all enabled except production test
+
+test delegate also updated
+
+
+---
+
+Scenario - all pass - plugin 0.12.8.0, all enabled except production test
+
+
+---
+
+Scenario - unit test fails - plugin 0.12.8.0, all enabled except production test
+
+
+---
+
+Scenario - unit test fails - plugin 0.12.7.0, all enabled except production test
+
+
+---
+
+Scenario - all pass - plugin 0.12.7.0, all enabled except production test
+
+
+---
+
+Scenario - all pass - plugin 0.12.5.0, mergeToMaster, versionTag and bintray all enabled
+
+
+---
+
+Scenario - unit test fail - plugin 0.12.5.0, mergeToMaster, versionTag and bintray all enabled
+
+
+---
+
+Scenario - unit test fail - updated plugin to 0.12.5.0
+
+
+---
+
+Scenario - success - updated plugin to 0.12.5.0, corrected version
+
+
+---
+
+Scenario - success - updated plugin to 0.12.5.0
+
+
+---
+
+Scenario - unit test fail - updated plugin to 0.12.1.0
+
+
+---
+
+Scenario - success - updated plugin to 0.12.1.0
+
+
+---
+
+Scenario - success - updated plugin to 0.12.0
+
+
+---
+---
+
 # [0.0.4.16.1109d53](https://github.com/davidsowerby/kaytee-test/tree/0.0.4.16.1109d53) (2017-06-14)
 
 ## Summary
